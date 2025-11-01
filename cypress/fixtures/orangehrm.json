@@ -1,0 +1,16 @@
+
+
+
+
+{
+  "username": "Admin",
+  "password": "admin123",
+  "expectedTitle": "OrangeHRM",
+  "name": "Christabel",
+  "expectedHeader" : "Personal Details",
+  "expectedHeader1" : "Address",
+  "expectedHeader2" : "Records Found",
+  "expectedHeader3" : "Attachments",
+  "expectedHeader4" : "Records",
+  "expectedHeader5" : "Add"
+}
